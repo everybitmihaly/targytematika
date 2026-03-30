@@ -1,0 +1,2 @@
+# targytematika
+Tárgytematikák nemzetköziesedésének vizsgálata digitális bölcsészeti módszerekkel
